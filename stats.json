@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-19T01:25:58.732Z",
+ "updated": "2026-12-19T08:08:53.015Z",
  "games": {
   "9760992210": {
-   "playing": 1,
-   "visits": 6404154
+   "playing": 4,
+   "visits": 6404274
   },
   "9427770602": {
    "playing": 0,
    "visits": 450060
   },
   "9764168286": {
-   "playing": 3,
-   "visits": 10141
+   "playing": 1,
+   "visits": 10202
   },
   "10744096167": {
    "playing": 0,
@@ -22,12 +22,12 @@
    "visits": 1279
   },
   "5974009462": {
-   "playing": 254,
-   "visits": 181396362
+   "playing": 243,
+   "visits": 181409317
   },
   "10770252936": {
-   "playing": 0,
-   "visits": 13067
+   "playing": 1,
+   "visits": 13103
   }
  }
 }
